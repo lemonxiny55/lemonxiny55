@@ -1,6 +1,9 @@
-
-
-# Lemon
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/lemon-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/lemon-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lemon-dark.svg">
+  <img src="./assets/lemon-light.svg" width="100%" alt="Lemon · lemonxiny55 — 一颗藏着终端提示符的字符画柠檬。">
+</picture>
 
 [@lemonxiny55](https://github.com/lemonxiny55) · Mechatronics undergraduate
 
@@ -14,19 +17,17 @@
 
 ## Featured Projects / 代表项目
 
-围绕 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH），目前主要在做这三个项目：
-
 **[dsh-code-index](https://github.com/lemonxiny55/dsh-code-index)**  
-让 Agent 找到任务相关代码、看清修改影响，切换项目不串上下文，文件变化后及时更新索引。  
+为 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）建立代码索引，帮 Agent 找到相关代码、判断改动影响。不同项目的上下文相互隔离，文件变化后会更新索引。  
 *Task and change context for agents, kept fresh and isolated across projects.*
 
-**[dsh-composition-doctor](https://github.com/lemonxiny55/dsh-composition-doctor)**  
-检查 DSH 插件与配置组合中的冲突，解释配置来源，让排查布局、路由和工具问题有据可查。  
-*Evidence-based diagnostics for DSH plugin composition and configuration conflicts.*
+**[antigravity-codex-worklog](https://github.com/lemonxiny55/antigravity-codex-worklog)**  
+让 Google Antigravity 像 Codex 一样在关键步骤报告进度，并把改动和验证结果记入工作日志。  
+*Codex-style progress updates and engineering logs for Google Antigravity.*
 
-**[dsh-lint-loop](https://github.com/lemonxiny55/dsh-lint-loop)**  
-把 Agent 编辑后的 lint 检查和修复连起来，聚焦本轮新引入的问题；仍在持续迭代。  
-*An evolving lint-and-fix loop focused on regressions introduced by agent edits.*
+**[g-helper-linux](https://github.com/lemonxiny55/g-helper-linux)** · Fork  
+从 [utajum/g-helper-linux](https://github.com/utajum/g-helper-linux) 派生，用于在 Linux 上调节华硕笔记本的风扇曲线和键盘灯效。  
+*Adjust fan curves and keyboard lighting on ASUS laptops running Linux.*
 
 ---
 
